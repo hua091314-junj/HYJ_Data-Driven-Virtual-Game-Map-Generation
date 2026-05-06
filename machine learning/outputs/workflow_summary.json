@@ -1,0 +1,18 @@
+{
+  "total_images": 2156,
+  "by_dataset": {
+    "game_map": 220,
+    "environment": 256,
+    "game_ui": 806,
+    "opengameart_asset": 874
+  },
+  "design_rules": 26,
+  "outputs": [
+    "python/outputs/cluster_results.csv",
+    "python/outputs/cluster_design_rules.csv",
+    "python/outputs/cluster_design_rules.json",
+    "python/outputs/api_rule_generation_prompt.json",
+    "python/outputs/plots/*.png",
+    "processing/VirtualGameMapGenerator/data/cluster_design_rules.csv"
+  ]
+}

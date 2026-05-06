@@ -1,0 +1,6 @@
+{
+  "purpose": "Use an analytical/generative API to convert image clusters into Processing map-generation rules.",
+  "input_file": "python/outputs/cluster_results.csv",
+  "expected_output_file": "python/outputs/cluster_design_rules.csv",
+  "prompt_template": "Given this dataset type, cluster id, representative titles, dominant biome/UI type, average brightness, contrast, and RGB values, generate structured rules for a Processing virtual game map generator. Return JSON with terrain_type, path_density, node_count, obstacle_density, boundary_type, overlay_type, palette, and animation_behavior."
+}
